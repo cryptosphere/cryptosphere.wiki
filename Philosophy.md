@@ -56,7 +56,7 @@ back to the network, ignoring the cost of the resources to those who provide
 it. There are two ways that greedy peers can abuse the system:
 
 1. Storage: greedy peers will seek to fill the system with objects only they
-   are interested in
+   are interested in without contributing storage space in return
 
 2. Bandwidth: greedy peers will consume content from the system without
    contributing bandwidth in return
