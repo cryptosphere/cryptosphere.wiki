@@ -66,7 +66,7 @@ bartering system: storage is traded for storage and bandwidth, and bandwidth
 is traded for bandwidth. Peers select the best trading partners based on their
 own self-interest and all available data, then engage in trades. Trades with
 newcomers are initially considered risky, but have the potential to grow into
-a potentially fruitful relationship.
+a fruitful relationship.
 
 Storage is negotiated in units called "creds" which equate to storing a single
 byte for one day (86400 seconds). At the end of the day peers can determine if
