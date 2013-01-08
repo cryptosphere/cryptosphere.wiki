@@ -10,10 +10,10 @@ The Cryptosphere seeks to be a [RFC 2718-friendly URL scheme participant][scheme
 
 The proposed new URL schemes are as follows:
 
-* **crypt**: identifies an arbitrary block
+* **crypt**: identifies a pointer to an object in the system (i.e. a head)
 * **crypt.node**: identifies the address of a particular node
 * **crypt.file**: identifies a particular file (i.e. a collection of blocks, or a tree)
-* **crypt.head**: identifies a pointer to another object
+* **crypt.block**: identifies an individual encrypted block in the system
 
 ### crypt.node: Verifiable address of a peer in the system
 
