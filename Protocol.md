@@ -21,6 +21,7 @@ CurveCP is a relatively new transport security protocol, is somewhat poorly unde
 * [Mutual Authentication](http://en.wikipedia.org/wiki/Mutual_authentication)
 * ["Perfect" Forward Secrecy](http://en.wikipedia.org/wiki/Perfect_forward_secrecy) (both passive and active, i.e. CurveCP offers forward secrecy even in the case of a MitM)
 * Small keys (256-bit via Curve25519 ECC)
+* Provides stream-oriented semantics (ala TCP) needed for large file transfers
 
 ### Cons
 
@@ -29,3 +30,16 @@ A quick note on the cons: all of these are due to the present state of the imple
 * "Alpha-test" quality according to its author. Experimental, poorly reviewed
 * [Poor performance in congested scenarios](http://bittesehr.sowna.org/CurveCP_benchmarking.pdf) (this is, again, due to the alpha-test quality of the current implementation)
 * [Current implementation has known security problems](http://codesinchaos.wordpress.com/2012/09/09/curvecp-1/)
+
+## DTLS
+
+[Datagram TLS](http://en.wikipedia.org/wiki/Datagram_Transport_Layer_Security) is the UDP equivalent of the Transport Layer Security. DTLS is fairly widely deployed and used for things like the [WebRTC](http://www.webrtc.org/) protocol.
+
+### Pros
+
+* Somewhat well known and researched
+
+### Cons
+
+* Does not provide forward secrecy
+* Does not provide stream-oriented semantics
