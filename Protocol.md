@@ -20,7 +20,7 @@ CurveCP is a relatively new transport security protocol, is somewhat poorly unde
 
 * [Mutual Authentication](http://en.wikipedia.org/wiki/Mutual_authentication)
 * ["Perfect" Forward Secrecy](http://en.wikipedia.org/wiki/Perfect_forward_secrecy) (both passive and active, i.e. CurveCP offers forward secrecy even in the case of a MitM)
-* Small keys (via Curve25519 ECC)
+* Small keys (256-bit via Curve25519 ECC)
 
 ### Cons
 
