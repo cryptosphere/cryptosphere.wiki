@@ -1,0 +1,23 @@
+# UDP-based protocol
+
+The Cryptosphere will use a UDP-based protocol. The motivation is NAT traversal via [UDP hole punching](http://en.wikipedia.org/wiki/UDP_hole_punching) (e.g. STUN/ICE). UDP-based protocols are employed by many P2P systems for this reason, such as the uTP protocol in BitTorrent. Freenet also moved from TCP to UDP to leverage this technique.
+
+UDP also has benefits for overlay networks (citation needed!)
+
+# Transport Security
+
+There are many options for securing UDP-based protocols. Transport security protocols are among the most difficult to design and the most fraught with errors, so the goal will be to leverage existing protocols/designs rather than inventing a new transport protocol (this is Crypto 101, yet many people fail it)
+
+The following options are being considered, with **CurveCP** being the present favored choice:
+
+## CurveCP
+
+[CurveCP](http://curvecp.org/) is a UDP-based encrypted transport protocol created by Daniel J. Bernstein based on primitives from the [Networking and Cryptography Library (NaCl)](http://nacl.cr.yp.to/) including the Curve25519 Diffie-Hellman algorithm and the XSalsa20 stream cipher.
+
+CurveCP is a relatively new transport security protocol, is somewhat poorly understood (or not even known) by the greater security community, and is incomplete by admission of its own author.
+
+### Pros
+
+* [Mutual Authentication](http://en.wikipedia.org/wiki/Mutual_authentication)
+* ["Perfect" Forward Secrecy](http://en.wikipedia.org/wiki/Perfect_forward_secrecy) (both passive and active)
+* Small keys (via Curve25519 ECC)
