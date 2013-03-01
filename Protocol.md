@@ -21,3 +21,11 @@ CurveCP is a relatively new transport security protocol, is somewhat poorly unde
 * [Mutual Authentication](http://en.wikipedia.org/wiki/Mutual_authentication)
 * ["Perfect" Forward Secrecy](http://en.wikipedia.org/wiki/Perfect_forward_secrecy) (both passive and active)
 * Small keys (via Curve25519 ECC)
+
+### Cons
+
+A quick note on the cons: all of these are due to the present state of the implementation and are *NOT* problems with the CuveCP protocol itself
+
+* "Alpha-test" quality according to its author. Experimental, poorly reviewed
+* [Poor performance in congested scenarios](http://bittesehr.sowna.org/CurveCP_benchmarking.pdf) (this is, again, due to the alpha-test quality of the current implementation)
+* [Current implementation has known security problems](http://codesinchaos.wordpress.com/2012/09/09/curvecp-1/)
