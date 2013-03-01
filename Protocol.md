@@ -44,9 +44,9 @@ A quick note on the cons: all of these are due to the present state of the imple
 * Does not provide forward secrecy
 * Does not provide stream-oriented semantics (would require some other UDP stream protocol like LEDBAT)
 
-### CurveCP Hybrid (CurveCP + LEDBAT)
+## CurveCP Hybrid (CurveCP + LEDBAT)
 
 > "There are some beautiful networking protocols that could be made with Curve25519.  CurveCP is but one."
-> - Dan Kaminsky (from [DJB@CCC 2011](http://dankaminsky.com/2011/01/05/djb-ccc/#curvecp))
+> -Dan Kaminsky (from [DJB@CCC 2011](http://dankaminsky.com/2011/01/05/djb-ccc/#curvecp))
 
 Creating a new encrypted transport protocol is a terrible idea. Fortunately, the cryptographic components of the CurveCP protocol (e.g. NaCl's [crypto_box](http://nacl.cr.yp.to/box.html)) are high-level and the [protocol is well-described](http://curvecp.org/packets.html).
