@@ -49,4 +49,4 @@ A quick note on the cons: all of these are due to the present state of the imple
 > "There are some beautiful networking protocols that could be made with Curve25519.  CurveCP is but one."
 > -Dan Kaminsky (from [DJB@CCC 2011](http://dankaminsky.com/2011/01/05/djb-ccc/#curvecp))
 
-Creating a new encrypted transport protocol is a terrible idea. Fortunately, the cryptographic components of the CurveCP protocol (e.g. NaCl's [crypto_box](http://nacl.cr.yp.to/box.html)) are high-level and the [protocol is well-described](http://curvecp.org/packets.html).
+Creating a new encrypted transport protocol is a terrible idea. Fortunately, the cryptographic components of the CurveCP protocol (e.g. NaCl's [crypto_box](http://nacl.cr.yp.to/box.html)) are high-level and the [protocol is well-described](http://curvecp.org/packets.html). Reimplementing the handshake on top of NaCl is not particularly difficult ([Grant Rodgers did an implementation in Ruby using RbNaCl](https://gist.github.com/grantr/4757832))
