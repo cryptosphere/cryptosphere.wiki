@@ -37,6 +37,7 @@ A quick note on the cons: all of these are due to the present state of the imple
 
 ### Pros
 
+* Multiple production quality implementations available
 * Somewhat well known and researched
 
 ### Cons
