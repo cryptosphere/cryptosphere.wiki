@@ -33,7 +33,7 @@ A quick note on the cons: all of these are due to the present state of the imple
 
 ## DTLS
 
-[Datagram TLS](http://en.wikipedia.org/wiki/Datagram_Transport_Layer_Security) is the UDP equivalent of the Transport Layer Security. DTLS is fairly widely deployed and used for things like the [WebRTC](http://www.webrtc.org/) protocol.
+[Datagram TLS](http://en.wikipedia.org/wiki/Datagram_Transport_Layer_Security) is the UDP equivalent of the Transport Layer Security protocol. DTLS is fairly widely deployed and used for things like the [WebRTC](http://www.webrtc.org/) protocol.
 
 ### Pros
 
