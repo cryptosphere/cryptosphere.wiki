@@ -41,6 +41,7 @@ A quick note on the cons: all of these are due to the present state of the imple
 
 * Multiple production quality implementations available
 * Somewhat well known and researched
+* Would probably make FIPS-140 certification easier
 
 ### Cons
 
