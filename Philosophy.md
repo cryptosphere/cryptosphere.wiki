@@ -89,22 +89,29 @@ How the Cryptosphere stores data
 --------------------------------
 
 As you might expect from the name, everything within the Cryptosphere is 
-encrypted using strong cryptography, in the form of public key ciphers,
-block ciphers, or hash functions. This includes every single packet used
-throughout the system (including the handshake!), and all data stored
-within the system.
+encrypted using strong cryptography. The following cryptographic components
+are used to secure data in the system:
+
+* [crypto_secretbox_xsalsa20poly1305][secretbox]: authenticated secret-key encryption of data blocks
+* [blake2][blake2]: hash-based key derivation, merkle trees for content identification
+* [curvecp][curvecp]: transport encryption
+
+[secretbox]: http://nacl.cr.yp.to/secretbox.html
+[blake2]: https://blake2.net/
+[curvecp]: http://curvecp.org/
 
 Data is stored using a technique called convergent encryption. Convergent
 encryption means that when a file is encrypted, you will always get the same
 cryptographic result, allowing files to be deduplicated globally. This
-approach works by calculating a hash (specifically a SHA256 hash) of a file's
-contents and using that as the key for a block cipher (specifically AES256).
+approach works by calculating a hash (specifically a Blake2 hash) of a file's
+contents and using that to derive the key for an authenticated block cipher
+(specifically crypto_secretbox_xsalsa20poly1305).
 
 The Cryptosphere identifies values by the hash of the *encrypted* contents,
 meaning to get the plaintext for a particular file you must know two hashes:
 the hash of the encrypted file (in order to ask the peer network to download
 the file) and the original hash of the file's plaintext contents (in order to
-have the AES256 key to decrypt it)
+have the crypto_secretbox_xsalsa20poly1305 key to decrypt it)
 
 Because of this, the act of transferring a file or parts of files from other
 peers does not mean you have access to the plaintext. This means that users of
