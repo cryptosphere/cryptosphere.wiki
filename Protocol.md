@@ -45,7 +45,7 @@ A quick note on the cons: all of these are due to the present state of the imple
 
 ### Cons
 
-* Does not provide forward secrecy
+* Does not provide forward secrecy (could with ECDH possibly?)
 * Does not provide stream-oriented semantics (would require some other UDP stream protocol like LEDBAT)
 
 ## CurveCP Hybrid (CurveCP + LEDBAT)
