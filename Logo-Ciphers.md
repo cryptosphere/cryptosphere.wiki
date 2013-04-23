@@ -11,3 +11,5 @@ Redux:
 ![Version 0 Redux](https://github.com/cryptosphere/cryptosphere/diff_blob/0078d674d5bf6ee311bc6c6f87aa30c676d06bde/logo.png?raw=true)
 
 If you can transcribe the binary values from the image(s) into a computer, you can probably solve this puzzle.
+
+**STATUS**: Unsolved
