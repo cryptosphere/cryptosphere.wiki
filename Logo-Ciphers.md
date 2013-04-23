@@ -14,10 +14,10 @@ If you can transcribe the binary values from the image(s) into a computer, you c
 
 **STATUS**: Unsolved
 
-## Version 1: Not Enough Information?
+## Version 1: Short Message
 
-This may look similar to the previous puzzle, but is more complex than a simple transcription problem. Can you solve this puzzle given the relatively short encrypted message? I think it's possible!
+This may look similar to the previous puzzle, but is more complex than a simple transcription problem. Can you solve this puzzle given the relatively short encrypted message?
 
 ![Version 1](https://github.com/cryptosphere/cryptosphere/raw/master/images/logo.png)
 
-**STATUS**: Unsolved
+**STATUS**: Solved
