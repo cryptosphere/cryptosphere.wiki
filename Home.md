@@ -4,5 +4,5 @@
 * [[Protocol]]: how peers within the Cryptosphere communicate with each other
 
 ---
-* [[I Broke The Cryptosphere]]: our bug bounty program!
+* [[I Broke The Cryptosphere]]: our bug bounty program
 * [[Logo Ciphers]]: crack progressively harder ciphers embedded in the Cryptosphere logo
