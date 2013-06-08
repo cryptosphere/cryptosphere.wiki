@@ -21,8 +21,8 @@ BLAKE2b and secretbox are combined as follows:
 * **c**: is the encrypted block computed as secretbox(k,0,p) meaning we encrypt ***p*** under ***k*** with a nonce of zero
 * **i**: is the ID of the block, computed as BLAKE2b(c,32,"block")
 
-This scheme deterministically computes the same block for the same combination of plaintext **p** and convergence secret **s**, while also ensuring every block is encrypted under a unique key. Because we derive a unique key per block, we do not need to worry about nonces and can always supply zeroes.
+This scheme deterministically computes the same block for the same combination of plaintext ***p*** and convergence secret ***s***, while also ensuring every block is encrypted under a unique key. Because we derive a unique key per block, we do not need to worry about nonces and can always supply zeroes.
 
 We also calculate a unique identifier for the block by hashing the ciphertext under the key "block". While it would be nice to use BLAKE2's personalization strings here, for various reasons the string "block" is supplied as a key instead. This may be amended in future versions of the block format.
 
-We can now locate and verify the integrity of any block in the system with knowledge of **i**, as the Cryptosphere provides a content addressable storage for blocks, i.e. given knowledge of **i** the Cryptosphere provides the ability to locate and obtain **c** (note: more details needed here). With knowledge of both **i** and **k** we can obtain the original plaintext of the block by using **i** to locate **c** then using **k** to decrypt **c** to obtain **p**.
+We can now locate and verify the integrity of any block in the system with knowledge of ***i***, as the Cryptosphere provides a content addressable storage for blocks, i.e. given knowledge of ***i*** the Cryptosphere provides the ability to locate and obtain ***c*** (note: more details needed here). With knowledge of both ***i*** and ***k*** we can obtain the original plaintext of the block by using ***i*** to locate ***c*** then using ***k*** to decrypt ***c*** to obtain ***p***.
