@@ -4,8 +4,6 @@ The Cryptosphere will use a UDP-based protocol. The motivation is NAT traversal 
 
 UDP also has benefits for overlay networks (citation needed!)
 
----
-
 # Transport Security
 
 There are many options for securing UDP-based protocols. Transport security protocols are among the most difficult to design and the most fraught with errors, so the goal will be to leverage existing protocols/designs rather than inventing a new transport protocol. Any system employing a homebrew transport encryption protocol is, at best, ill-advised, and at worst, horribly horribly insecure.
