@@ -12,3 +12,11 @@ The following cryptographic primitives are used:
 
 * [BLAKE2b hash function](https://blake2.net/): an extremely fast hash function optimized for 64-bit platforms, with similar security properties to SHA3. BLAKE2b was created after feedback from the SHA3 competition, in which the original BLAKE function was a finalist.
 * [secretbox](http://nacl.cr.yp.to/secretbox.html): an authenticated symmetric key encryption system from the [Networking and Cryptography Library (NaCl)](http://nacl.cr.yp.to/) which combines the [XSalsa20 stream cipher](http://cr.yp.to/snuffle/xsalsa-20110204.pdf) with the [Poly1305 MAC](http://cr.yp.to/mac.html). XSalsa20 is based on (and provably secure as) the Salsa20 stream cipher, one of the four finalist stream ciphers in the [eSTREAM portfolio](http://www.ecrypt.eu.org/stream/)
+
+BLAKE2b and secretbox are combined as follows:
+
+* **p**: is the 0 to 1 MiB plaintext to be encrypted
+* **s**: is an optional convergence secret of 0 (i.e. omitted) to 64 bytes in length
+* **k**: is the 32-byte symmetric key we will use, which we derive as BLAKE2b(p,32,s) 
+* **c**: is the encrypted block computed as secretbox(k,0,p)
+* **i**: is the ID of the block, computed as BLAKE2b(c,32)
