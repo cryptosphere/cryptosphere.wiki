@@ -2,7 +2,7 @@ The Cryptosphere exposes a "blob store" model similar to Amazon S3. All files in
 
 ## Blocks
 
-Blocks are the fundamental cryptographic building component of the system. Blocks contain between 0 and 1 Mebibyte (1048576 bytes) of plaintext. Every block in the entire system is convergently encrypted with a unique key.
+Blocks are the fundamental cryptographic building component of the system. Blocks contain between 0 and 1 Mebibyte (1048576 bytes) of plaintext. Every block in the entire system is convergently encrypted with a unique key, derived as the combination of the hash of the original content and an optional "convergence secret" which allows individuals, groups, or all users of the system to store data in a manner that always produces the same ciphertext for the given plaintext.
 
 ### Version 0
 
