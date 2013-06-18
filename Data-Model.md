@@ -48,8 +48,20 @@ A secure MAC (Poly1305) is used to verify the integrity of the data, however it'
 
 ## Data Blocks
 
-Data blocks store up to 1MiB of arbitrary data, in addition to their header. The header is **2 bytes**. Once decrypted, data blocks have the following structure.
+Data blocks store up to 1MiB of arbitrary data, in addition to their header. The header is **2 bytes**. Once decrypted, data blocks have the following structure:
 
-* **version byte** (`[a-z0-9]`): indicates the version of the data block format. The only acceptable value is `0`
-* **`D`**: indicates this block is a data block
+* **version byte** (`[a-z0-9]`): indicates the version of the data block format. The only allowed value is `0`
+* **`D`**: indicates a data block
 * **data** (`.{0,1048576}`): up to 1MiB of arbitrary data
+
+## List Blocks
+
+List blocks provide both IDs and secret keys to multiple other sub-blocks, and are used to store files which are larger than 1MiB. List blocks can point to multiple data sub-blocks, or potentially other list sub-blocks in a structure known as a [Merkle tree](http://en.wikipedia.org/wiki/Merkle_tree).
+
+List Blocks have the following structure:
+
+** **version byte** (`[a-z0-9]`): indicates the version of the list block format. The only allowed value is `0`
+* **`L`**: indicates a list block
+* **shadow block ID** (`.{32}`): the ID of a block which contains only the IDs (and not the keys) of the blocks listed in this block (see "Shadow Blocks" below)
+* **shadow block key** (`.{32}`): the secret key to the shadow block. Together with the shadow block ID, provides a capability for verifying the integrity of the sub-blocks of this block
+* **ID:key tuples** (`(.{64}){1,16384}`): ID and key tuples composed of 32-byte IDs and 32-byte secret keys, each mapping onto a sub-block. Sub-blocks are assumed to be encrypted using the same version as their parent block, which for now is always 0.
