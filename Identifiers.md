@@ -51,4 +51,4 @@ An example URI that provides only verify access to the same block as above is:
 with the following subcomponents:
 
 * **ID**: a secure identifier for obtaining and verifying the integrity of a block
-* **key**: a secret key with which the block can be decrypted
+* **key** *(optional)*: a secret key with which the block can be decrypted
