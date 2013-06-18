@@ -46,7 +46,11 @@ A secure MAC (Poly1305) is used to verify the integrity of the data, however it'
 * Calculate the BLAKE2b hash of ***c*** and ensure it matches ***i***
 * Verify the integrity of ***c*** under ***k*** using Poly1305 (performed for us by secretbox)
 
-## Data Blocks
+## Block Types
+
+The Cryptosphere defines the following block types as the structural components of its data model:
+
+### Data Blocks
 
 Data blocks store up to 1MiB of arbitrary data, in addition to their header. The header is **2 bytes**. Once decrypted, data blocks have the following structure:
 
@@ -54,7 +58,7 @@ Data blocks store up to 1MiB of arbitrary data, in addition to their header. The
 * **`D`**: indicates a data block
 * **data** (`.{0,1048576}`): up to 1MiB of arbitrary data
 
-## Key Blocks
+### Key Blocks
 
 Key blocks provide secret keys to multiple other sub-blocks, and are used to store files which are larger than 1MiB. List blocks can point to multiple data sub-blocks, or potentially other list sub-blocks in a structure known as a [Merkle tree](http://en.wikipedia.org/wiki/Merkle_tree), although the present version of the Cryptosphere does not yet support nested key blocks.
 
@@ -68,7 +72,7 @@ Key Blocks have the following structure:
 
 In order to access a particular sub-block of a key block, a client must also obtain the corresponding shadow block which contains the IDs of the sub-blocks.
 
-## Shadow Blocks
+### Shadow Blocks
 
 Shadow blocks provide the verification capability for sub-blocks without revealing their contents. Each shadow block maps directly onto a list block, but contains only the IDs of the sub-blocks, rather than the secret keys.
 
