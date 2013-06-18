@@ -25,5 +25,5 @@ URIs take the following form:
 
 with the following subcomponents:
 
-* address: presently assumed to be a Base32-encoded string, but in lower-case (i.e. "Zooko-style Base32") matching the regex [a-z0-9]+
+* address: Base32-encoded string in lower-case (i.e. "Zooko-style Base32") matching the regex [a-z0-9]+
 * version ID: a character matching [a-z0-9] identifying the addressing protocol this URI corresponds to. The only version at the present time is "0", which indicates the addressing scheme is based on Curve25519 public keys.
