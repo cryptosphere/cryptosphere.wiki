@@ -23,7 +23,7 @@ Node URIs take the following form:
 
     crypt.node:<address><version ID>
 
-An example URI is:
+An example node URI is:
 
     crypt.node:ud2fcell727vgj6q524l5hzk7xprpkzurokcv745rpntcd67qhqa0
 
@@ -38,6 +38,17 @@ Blocks are the primitive for encrypted storage in the system, and represent 1MiB
 
 Block URIs take the following form:
 
-    crypt.block:<id>#<readcap>
+    crypt.block:<ID>#<key>
+
+An example URI that provides both read and verify access is:
+
+    crypt.block:epmx35b3vnfz2pptk647lsnmuydrxaqzb545jjjxkmgyz3wvavxa0#7ormyvtshlg3myd2q3d5oqzxls5dqg4aujxsa7grua6lj2ixzu2q
+
+An example URI that provides only verify access to the same block as above is:
+
+    crypt.block:epmx35b3vnfz2pptk647lsnmuydrxaqzb545jjjxkmgyz3wvavxa0
 
 with the following subcomponents:
+
+* **ID**: a secure identifier for obtaining and verifying the integrity of a block
+* **key**: a secret key with which the block can be decrypted
