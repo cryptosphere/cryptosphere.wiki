@@ -2,7 +2,7 @@ The Cryptosphere exposes a "blob store" model similar to Amazon S3. All files in
 
 ## Threat Model
 
-* We are handing data to a potential attacker
+* We are handing data to a potential attacker, which is securely identified by an ID and encrypted with a secret key
 * This portion of the threat model assumes we ask the potential attacker for the data we originally gave them, and they give something back to us, potentially the data we are interested in. For now we're unconcerned with them losing the data or whatever
 * They're going to give us something and we need to ensure it's what we expect, even if we lost the original data and have only an ID by which to access it
 * We would like to ensure the confidentiality of the data even when it's in the hands of an attacker, as long as they don't have the secret key for it
