@@ -1,5 +1,13 @@
 The Cryptosphere exposes a "blob store" model similar to Amazon S3. All files in the system are immutable. Files provide both the base abstraction for all persistent distributed state in the system and a way to store user-provided data in a distributed manner. All files are encrypted. Access is controlled using a [capability-based security](http://en.wikipedia.org/wiki/Capability-based_security) model.
 
+## Threat Model
+
+* We are handing data to a potential attacker
+* This portion of the threat model assumes we ask the potential attacker for the data we originally gave them, and they give something back to us, potentially the data we are interested in. For now we're unconcerned with them losing the data or whatever
+* They're going to give us something and we need to ensure it's what we expect, even if we lost the original data and have only an ID by which to access it
+* We would like to ensure the confidentiality of the data even when it's in the hands of an attacker, as long as they don't have the secret key for it
+* We would like to (electively) ensure against the [confirmation of file attack](http://en.wikipedia.org/wiki/Convergent_encryption#Known_Attacks) and [learn the remaining information attack](https://tahoe-lafs.org/hacktahoelafs/drew_perttula.html) in [convergent encryption systems](http://en.wikipedia.org/wiki/Convergent_encryption).
+
 ## Blocks
 
 Blocks are the fundamental cryptographic building component of the system. Blocks contain between 0 and 1 Mebibyte (1048576 bytes) of plaintext, along with a small amount (2 bytes) of metadata which is encrypted along with the plaintext. Every block in the entire system is convergently encrypted with a unique key, derived as the combination of the hash of the original content and an optional "convergence secret" which allows individuals, groups, or all users of the system globally to store data in a manner that always produces the same ciphertext for the given plaintext.
