@@ -7,7 +7,7 @@ The Cryptosphere exposes a "blob store" model similar to Amazon S3. All files in
 * They're going to give us something and we need to ensure it's what we expect, even if we lost the original data and have only an ID by which to access it
 * We would like to ensure the confidentiality of the data even when it's in the hands of an attacker, as long as they don't have the secret key for it
 * We would like to (electively) guard against the [confirmation of file attack](http://en.wikipedia.org/wiki/Convergent_encryption#Known_Attacks) and [learn the remaining information attack](https://tahoe-lafs.org/hacktahoelafs/drew_perttula.html) in [convergent encryption systems](http://en.wikipedia.org/wiki/Convergent_encryption) by using a "convergence secret" (see below)
-* We would like for files to remain confidential even if IDs and the convergence secret is known to a attacker (but not the secret keys)
+* We would like for files to remain confidential even if an ID and the convergence secret are known to an attacker (but not the secret keys)
 
 ## Blocks
 
