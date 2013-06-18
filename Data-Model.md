@@ -15,7 +15,7 @@ Blocks are the fundamental cryptographic building component of the system. Block
 
 ### Version 0
 
-The following describes the initial block format. Versioning is proactively included in the system in preparation for the event that security issues arise in the ciphers used in the system and they need to be changed out after weaknesses are discovered.
+The following describes the initial block format. Versioning is proactively included in the system in preparation for the event that security issues are discovered in the ciphers used in this version and they need to be changed out for newer, better ciphers without known vulnerabilities.
 
 The following cryptographic primitives are used:
 
