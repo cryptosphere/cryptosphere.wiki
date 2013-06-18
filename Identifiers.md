@@ -21,7 +21,7 @@ These addresses are globally unique in a cryptographically verifiable manner and
 
 Node URIs take the following form:
 
-    crypt.node:<address><version ID>
+    crypt.node:<address><version>
 
 An example node URI is:
 
@@ -29,8 +29,8 @@ An example node URI is:
 
 with the following subcomponents:
 
-* address: Base32-encoded string in lower-case (i.e. "Zooko-style Base32") matching the regex [a-z0-9]+
-* version ID: a character matching [a-z0-9] identifying the addressing protocol this URI corresponds to. The only version at the present time is "0", which indicates the addressing scheme is based on Ed25519 public keys.
+* address: Base32-encoded string in lower-case (i.e. "Zooko-style Base32") matching the regex `[a-z0-9]+`
+* version: a character matching `[a-z0-9]` identifying the addressing protocol this URI corresponds to. The only version at the present time is "0", which indicates the addressing scheme is based on Ed25519 public keys.
 
 ### crypt.block: Secure block address
 
@@ -38,7 +38,7 @@ Blocks are the primitive for encrypted storage in the system, and represent 1MiB
 
 Block URIs take the following form:
 
-    crypt.block:<ID>#<key>
+    crypt.block:<ID><version>#<key>
 
 An example URI that provides both read and verify access is:
 
@@ -50,5 +50,6 @@ An example URI that provides only verify access to the same block as above is:
 
 with the following subcomponents:
 
-* **ID**: a secure identifier for obtaining and verifying the integrity of a block
+* **ID**: a secure identifier for obtaining and verifying the integrity of a block matching the regex `[a-z0-9]+`
+* **version**: a character matching `[a-z0-9]` identifying the addressing protocol this URI corresponds to. The only version at the present time is "0", which indicates blocks are based on a BLAKE2bXSalsa20Poly1305 primitive described in the [Data Model page](https://github.com/cryptosphere/cryptosphere/wiki/Data-Model).
 * **key** *(optional)*: a secret key with which the block can be decrypted
