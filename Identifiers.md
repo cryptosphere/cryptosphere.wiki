@@ -12,18 +12,32 @@ The proposed new URL schemes are as follows:
 
 * **crypt**: identifies a pointer to an object in the system (i.e. a head)
 * **crypt.node**: identifies the address of a particular node
-* **crypt.file**: identifies a particular file (i.e. a collection of blocks, or a tree)
 * **crypt.block**: identifies an individual encrypted block in the system
+* **crypt.file**: identifies a particular file (i.e. a collection of blocks, or a tree)
 
 ### crypt.node: Secure peer address
 
 These addresses are globally unique in a cryptographically verifiable manner and likewise map to only a single network address. Running multiple nodes with the same credentials is considered an error in the same way IP address or MAC address reuse is considered an error.
 
-URIs take the following form:
+Node URIs take the following form:
 
     crypt.node:<address><version ID>
+
+An example URI is:
+
+    crypt.node:ud2fcell727vgj6q524l5hzk7xprpkzurokcv745rpntcd67qhqa0
 
 with the following subcomponents:
 
 * address: Base32-encoded string in lower-case (i.e. "Zooko-style Base32") matching the regex [a-z0-9]+
 * version ID: a character matching [a-z0-9] identifying the addressing protocol this URI corresponds to. The only version at the present time is "0", which indicates the addressing scheme is based on Ed25519 public keys.
+
+### crypt.block: Secure block address
+
+Blocks are the primitive for encrypted storage in the system, and represent 1MiB chunks of encrypted data.
+
+Block URIs take the following form:
+
+    crypt.block:<id>#<readcap>
+
+with the following subcomponents:
