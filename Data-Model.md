@@ -1,5 +1,10 @@
 The Cryptosphere exposes a "blob store" model similar to Amazon S3. All files in the system are immutable. Files provide both the base abstraction for all persistent distributed state in the system and a way to store user-provided data in a distributed manner. All files are encrypted. Access is controlled using a [capability-based security](http://en.wikipedia.org/wiki/Capability-based_security) model.
 
+Files have two capability levels:
+
+* **Verify**: Anyone who knows the ID of a file can verify they've received the correct ciphertext by computing the hash of the ciphertext
+* **Read**: Anyone who knows both the ID of a file and its secret key can verify the ID as described above then decrypt the file with the key
+
 ## Threat Model
 
 * We are handing data to a potential attacker, which is securely identified by an ID and encrypted with a secret key
