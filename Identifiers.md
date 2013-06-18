@@ -29,7 +29,7 @@ An example node URI is:
 
 with the following subcomponents:
 
-* address: Base32-encoded string in lower-case (i.e. "Zooko-style Base32") matching the regex `[a-z0-9]+`
+* address: Base32-encoded string in lower-case (i.e. "Zooko-style Base32") matching the regex `[a-z0-9]{52}`
 * version: a character matching `[a-z0-9]` identifying the addressing protocol this URI corresponds to. The only version at the present time is "0", which indicates the addressing scheme is based on Ed25519 public keys.
 
 ### crypt.block: Secure block address
@@ -50,6 +50,6 @@ An example URI that provides only verify access to the same block as above is:
 
 with the following subcomponents:
 
-* **ID**: a secure identifier for obtaining and verifying the integrity of a block matching the regex `[a-z0-9]+`
+* **ID**: a secure identifier for obtaining and verifying the integrity of a block matching the regex `[a-z0-9]{52}`
 * **version**: a character matching `[a-z0-9]` identifying the addressing protocol this URI corresponds to. The only version at the present time is "0", which indicates blocks are based on a BLAKE2bXSalsa20Poly1305 primitive described in the [Data Model page](https://github.com/cryptosphere/cryptosphere/wiki/Data-Model).
 * **key** *(optional)*: a secret key with which the block can be decrypted
