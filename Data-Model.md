@@ -48,7 +48,8 @@ A secure MAC (Poly1305) is used to verify the integrity of the data, however it'
 
 ## Data Blocks
 
-Data blocks store up to 1MiB of arbitrary data, in addition to their header. The header is **2 bytes** long and has the following structure:
+Data blocks store up to 1MiB of arbitrary data, in addition to their header. The header is **2 bytes**. Once decrypted, data blocks have the following structure.
 
 * **`D`**: indicates this block is a data block
 * **version byte** (`[a-z0-9]`): indicates the version of the data block format. The only acceptable value is `0`
+* **data** (`.{0,1048576}`): up to 1MiB of arbitrary data
