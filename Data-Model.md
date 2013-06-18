@@ -55,7 +55,7 @@ The Cryptosphere defines the following block types as the structural components 
 Data blocks store up to 1MiB of arbitrary data, in addition to their header. The header is **2 bytes**. Once decrypted, data blocks have the following structure:
 
 * **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
-* **`D` (0x44)**: indicates a data block
+* **`D`** (0x44): indicates a data block
 * **data** (`.{0,1048576}`): up to 1MiB of arbitrary data
 
 ### Key Blocks
