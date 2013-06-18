@@ -55,7 +55,7 @@ The Cryptosphere defines the following block types as the structural components 
 Data blocks store up to 1MiB of arbitrary data, in addition to their header. The header is **2 bytes**. Once decrypted, data blocks have the following structure:
 
 * **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
-* **`D`**: indicates a data block
+* **`D` (0x44)**: indicates a data block
 * **data** (`.{0,1048576}`): up to 1MiB of arbitrary data
 
 ### Key Blocks
@@ -65,7 +65,7 @@ Key blocks provide secret keys to multiple other sub-blocks, and are used to sto
 Key Blocks have the following structure:
 
 * **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
-* **`K`**: indicates a key block
+* **`K`** (0x4b): indicates a key block
 * **shadow block ID** (`.{32}`): the ID of a block which contains only the IDs (but not the keys) of the blocks listed in this block (see "Shadow Blocks" below)
 * **shadow block key** (`.{32}`): the secret key to the shadow block. Together with the shadow block ID, provides a capability for verifying the integrity of the sub-blocks of this block
 * **keys** (`(.{32}){1,32768}`): The secret keys for between 1 and 32768 other sub-blocks which belong to this block. Each list block which maps directly onto data blocks can therefore represent up to 32 Gibibytes (34359738368 bytes) of data.
@@ -79,5 +79,5 @@ Shadow blocks provide the verification capability for sub-blocks without reveali
 Shadow Blocks have the following structure:
 
 * **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
-* **`S`**: indicates a shadow block
+* **`S`** (0x53): indicates a shadow block
 * **IDs** (`(.{32}){1,32768}`): The IDs for between 1 and 32768 other sub-blocks which belong to this shadow block. Any peer with this block alone is able to verify the integrity of all of its sub-blocks, but cannot decrypt them without the corresponding key block
