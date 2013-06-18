@@ -60,7 +60,7 @@ List blocks provide both IDs and secret keys to multiple other sub-blocks, and a
 
 List Blocks have the following structure:
 
-** **version byte** (`[a-z0-9]`): indicates the version of the list block format. The only allowed value is `0`
+* **version byte** (`[a-z0-9]`): indicates the version of the list block format. The only allowed value is `0`
 * **`L`**: indicates a list block
 * **shadow block ID** (`.{32}`): the ID of a block which contains only the IDs (and not the keys) of the blocks listed in this block (see "Shadow Blocks" below)
 * **shadow block key** (`.{32}`): the secret key to the shadow block. Together with the shadow block ID, provides a capability for verifying the integrity of the sub-blocks of this block
