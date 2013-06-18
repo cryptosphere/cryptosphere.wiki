@@ -15,7 +15,7 @@ The proposed new URL schemes are as follows:
 * **crypt.file**: identifies a particular file (i.e. a collection of blocks, or a tree)
 * **crypt.block**: identifies an individual encrypted block in the system
 
-### crypt.node: Verifiable address of a peer in the system
+### crypt.node: Secure peer address
 
 These addresses are globally unique in a cryptographically verifiable manner and likewise map to only a single network address. Running multiple nodes with the same credentials is considered an error in the same way IP address or MAC address reuse is considered an error.
 
