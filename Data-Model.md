@@ -50,18 +50,30 @@ A secure MAC (Poly1305) is used to verify the integrity of the data, however it'
 
 Data blocks store up to 1MiB of arbitrary data, in addition to their header. The header is **2 bytes**. Once decrypted, data blocks have the following structure:
 
-* **version byte** (`[a-z0-9]`): indicates the version of the data block format. The only allowed value is `0`
+* **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
 * **`D`**: indicates a data block
 * **data** (`.{0,1048576}`): up to 1MiB of arbitrary data
 
-## List Blocks
+## Key Blocks
 
-List blocks provide both IDs and secret keys to multiple other sub-blocks, and are used to store files which are larger than 1MiB. List blocks can point to multiple data sub-blocks, or potentially other list sub-blocks in a structure known as a [Merkle tree](http://en.wikipedia.org/wiki/Merkle_tree).
+Key blocks provide secret keys to multiple other sub-blocks, and are used to store files which are larger than 1MiB. List blocks can point to multiple data sub-blocks, or potentially other list sub-blocks in a structure known as a [Merkle tree](http://en.wikipedia.org/wiki/Merkle_tree), although the present version of the Cryptosphere does not yet support nested key blocks.
 
-List Blocks have the following structure:
+Key Blocks have the following structure:
 
-* **version byte** (`[a-z0-9]`): indicates the version of the list block format. The only allowed value is `0`
-* **`L`**: indicates a list block
-* **shadow block ID** (`.{32}`): the ID of a block which contains only the IDs (and not the keys) of the blocks listed in this block (see "Shadow Blocks" below)
+* **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
+* **`K`**: indicates a key block
+* **shadow block ID** (`.{32}`): the ID of a block which contains only the IDs (but not the keys) of the blocks listed in this block (see "Shadow Blocks" below)
 * **shadow block key** (`.{32}`): the secret key to the shadow block. Together with the shadow block ID, provides a capability for verifying the integrity of the sub-blocks of this block
-* **ID:key tuples** (`(.{64}){1,16384}`): ID and key tuples composed of 32-byte IDs and 32-byte secret keys, each mapping onto a sub-block. Sub-blocks are assumed to be encrypted using the same version as their parent block, which for now is always 0.
+* **keys** (`(.{32}){1,32768}`): The secret keys for between 1 and 32768 other sub-blocks which belong to this block. Each list block which maps directly onto data blocks can therefore represent up to 32 Gibibytes (34359738368 bytes) of data.
+
+In order to access a particular sub-block of a key block, a client must also obtain the corresponding shadow block which contains the IDs of the sub-blocks.
+
+## Shadow Blocks
+
+Shadow blocks provide the verification capability for sub-blocks without revealing their contents. Each shadow block maps directly onto a list block, but contains only the IDs of the sub-blocks, rather than the secret keys.
+
+Shadow Blocks have the following structure:
+
+* **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
+* **`S`**: indicates a shadow block
+* **IDs** (`(.{32}){1,32768}`): The IDs for between 1 and 32768 other sub-blocks which belong to this shadow block. Any peer with this block alone is able to verify the integrity of all of its sub-blocks, but cannot decrypt them without the corresponding key block
