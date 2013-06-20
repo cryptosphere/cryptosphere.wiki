@@ -5,6 +5,8 @@ Files have two capability levels:
 * **Verify**: Anyone who knows the ID of a file can verify they've received the correct ciphertext by computing the hash of the ciphertext
 * **Read**: Anyone who knows both the ID of a file and its secret key can verify the ID as described above then decrypt the file with the key
 
+Files are composed of *blocks* which are the core encryption primitive of the system.
+
 ## Threat Model
 
 * We are handing data to a potential attacker, which is securely identified by an ID and encrypted with a secret key
@@ -17,6 +19,13 @@ Files have two capability levels:
 ## Diagram of an Immutable File
 
 ![Immutable File Diagram](http://i.imgur.com/BNrI9Oi.png)
+
+Diagram showing the structure and arrangement of blocks within the Cryptosphere:
+
+* **K**: Key Blocks
+* **D**: Data Blocks
+* **S**: Shadow Blocks
+* **J**: Join Blocks
 
 ## Block Encryption Scheme
 
