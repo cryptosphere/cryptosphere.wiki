@@ -73,7 +73,7 @@ Data blocks store up to 1MiB of arbitrary data, in addition to their header. The
 
 ### Key Blocks
 
-Key blocks provide secret keys to multiple other sub-blocks, and are used to store files which are larger than 1MiB. List blocks can point to multiple data sub-blocks, or potentially other list sub-blocks in a structure known as a [Merkle tree](http://en.wikipedia.org/wiki/Merkle_tree), although the present version of the Cryptosphere does not yet support nested key blocks.
+Key blocks provide secret keys to multiple other sub-blocks, and are used to store files which are larger than 1MiB. Key blocks can point to multiple data sub-blocks, or potentially other list sub-blocks in a structure known as a [Merkle tree](http://en.wikipedia.org/wiki/Merkle_tree), although the present version of the Cryptosphere does not yet support nested key blocks.
 
 Key Blocks have the following structure:
 
@@ -81,13 +81,13 @@ Key Blocks have the following structure:
 * **`K`** (0x4b): indicates a key block
 * **shadow block ID** (`.{32}`): the ID of a block which contains only the IDs (but not the keys) of the blocks listed in this block (see "Shadow Blocks" below)
 * **shadow block key** (`.{32}`): the secret key to the shadow block. Together with the shadow block ID, provides a capability for verifying the integrity of the sub-blocks of this block
-* **keys** (`(.{32}){1,32768}`): The secret keys for between 1 and 32768 other sub-blocks which belong to this block. Each list block which maps directly onto data blocks can therefore represent up to 32 Gibibytes (34359738368 bytes) of data.
+* **keys** (`(.{32}){1,32768}`): The secret keys for between 1 and 32768 other sub-blocks which belong to this block. Each key block maps directly onto data blocks can therefore represent up to 32 Gibibytes (34359738368 bytes) of data.
 
 In order to access a particular sub-block of a key block, a client must also obtain the corresponding shadow block which contains the IDs of the sub-blocks.
 
 ### Shadow Blocks
 
-Shadow blocks provide the verification capability for sub-blocks without revealing their contents. Each shadow block maps directly onto a list block, but contains only the IDs of the sub-blocks, rather than the secret keys.
+Shadow blocks provide the verification capability for sub-blocks without revealing their contents. Each shadow block maps directly onto a key block, but contains only the IDs of the sub-blocks, rather than the secret keys.
 
 Shadow Blocks have the following structure:
 
