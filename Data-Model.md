@@ -94,3 +94,19 @@ Shadow Blocks have the following structure:
 * **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
 * **`S`** (0x53): indicates a shadow block
 * **IDs** (`(.{32}){1,32768}`): The IDs for between 1 and 32768 other sub-blocks which belong to this shadow block. Any peer with this block alone is able to verify the integrity of all of its sub-blocks, but cannot decrypt them without the corresponding key block
+
+### Join Blocks
+
+*NOTE: the initial version of the Cryptosphere will not implement join blocks. They are described here to show how the shadow tree structure can be expanded to more than one level*
+
+Join blocks are used to shadow non-leaf levels in the Merkle tree. They join together two shadow blocks, identified in the diagram above as S1 and S2. S1 points to the next level of key blocks. S2 points to the next level of shadow blocks. In addition, join blocks contain the keys to all of the shadow blocks in the next level (i.e. the ones point to by S2). This allows someone with knowledge of the join block to perform a "deep verify" of the entire structure of the Merkle tree, without revealing its contents.
+
+Join Blocks have the following structure:
+
+* **version byte** (`[a-z0-9]`): indicates the version of the block format. The only allowed value is `0`
+* **`K`** (0x4b): indicates a key block
+* **S1 block ID** (`.{32}`): the ID of a shadow block which contains only the IDs (but not the keys) of the *key blocks* in the next level of the tree
+* **S1 block key** (`.{32}`): the secret key to the S1 block
+* **S2 block ID** (`.{32}`): the ID of a shadow block which contains only the IDs (but not the keys) of the *shadow blocks* in the next level of the tree
+* **S2 block key** (`.{32}`): the secret key to the S2 block
+* **keys** (`(.{32}){1,32768}`): The secret keys for between 1 and 32768 shadow blocks (whose IDs are stored in S2) in the next level of the tree
