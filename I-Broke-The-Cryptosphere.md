@@ -4,6 +4,6 @@ Crypto is really, really, really, really, really hard! Living up to a name like 
 
 How do you get them fixed? Point them out! Why should you bother pointing them out, or even looking for them in the first place? I'm sure if you're smart enough to even find them you're a very busy person with important things to do. Things much more important than looking for security flaws in the Cryptosphere, right?
 
-I want to have a bug bounty program! Seems good, right? It's not active now. But it will be soon!
+There will be a bug bounty program! Seems good, right? It's not active now. But it will be soon!
 
 If you're picking through the existing source code looking for flaws already, just keep in mind: *it's not ready yet*
