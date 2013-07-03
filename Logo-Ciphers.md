@@ -18,6 +18,14 @@ If you can transcribe the binary values from the image(s) into a computer, you c
 
 This may look similar to the previous puzzle, but is more complex than a simple transcription problem. Can you solve this puzzle given the relatively short encrypted message?
 
-![Version 1](https://github.com/cryptosphere/cryptosphere/raw/master/images/logo.png)
+![Version 1](https://raw.github.com/cryptosphere/cryptosphere/6da8e328b1175d1d24c4a9d35d6989583d8b6c6a/images/logo.png)
 
 **STATUS**: Solved
+
+## Level 2: Long Message
+
+Another similar looking puzzle, using a different cipher with a longer message.
+
+![Version 2](https://raw.github.com/cryptosphere/cryptosphere/b0f8c7e512a3ca67189e6835d6e8b2b46447b2b3/images/logo.png)
+
+**STATUS**: Unsolved
