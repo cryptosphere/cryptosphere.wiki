@@ -4,4 +4,6 @@ A: Yes, it should be possible to purchase storage service from other peers.
 
 ### Q: How does this differ from myriad other world-scale P2P solutions such as Freenet and GNUnet?
 
-A: The long term goal of the Cryptosphere is to provide an encrypted application platform using a capability-based security model, which privacy-preserving applications can be built on top of. At the same time, the Cryptosphere needs to solve the problems of selecting peers to collaborate with intelligently, and also provide a distributed accounting system. For more information, please see Tony Arcieri's blog post "[The cloud isn't dead, it just needs to evolve](http://tonyarcieri.com/the-cloud-isnt-dead-it-just-needs-to-evolve)"
+A: The Cryptosphere bears many similarities to existing systems. It can be seen as a specific experiment around a general theme of projects involving distributed P2P data sharing. The hypothesis is that the exact recipe of components necessary to be useful has not been created yet.
+
+The main differentiator might be the system's simplicity. Where projects like Freenet and GNUnet have wide-reaching goals, such as preserving confidentiality and anonymity simultaneously, the Cryptosphere punts on the problem of an anonymizing overlay network and focuses directly on the problem of secure P2P data storage and building a web-based application framework around that. If users of the Cryptosphere want an anonymizing overlay network as well, there are many to choose from, such as [Tor](https://www.torproject.org/) and [I2P](http://www.i2p2.de/)
