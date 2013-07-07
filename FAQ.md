@@ -1,4 +1,4 @@
-### Q: Will I be able to use the system just as a client, without providing storage/bandwidth myself, just as a client node? For example, if I just want cloud hosting, Could I buy creds from somewhere using traditional money and use the system?
+### Q: Will I be able to use the system just as a client, without providing storage/bandwidth myself, just as a client node? For example, if I just want cloud hosting, could I buy creds from somewhere using traditional money and use the system?
 
 A: Yes, it should be possible to purchase storage service from other peers.
 
