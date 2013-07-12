@@ -111,6 +111,6 @@ Join Blocks have the following structure:
 * **S2 block key** (`.{32}`): the secret key to the S2 block
 * **keys** (`(.{32}){1,32768}`): The secret keys for between 1 and 32768 shadow blocks (whose IDs are stored in S2) in the next level of the tree
 
-# Suggested Reading
+## Suggested Reading
 * [Message-Locked Encryption for
 Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
