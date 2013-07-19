@@ -112,5 +112,6 @@ Join Blocks have the following structure:
 * **keys** (`(.{32}){1,32768}`): The secret keys for between 1 and 32768 shadow blocks (whose IDs are stored in S2) in the next level of the tree
 
 ## Suggested Reading
+* [Efficient Sharing of Encrypted Data (GNUnet Design)](http://grothoff.org/christian/esed.pdf)
 * [Message-Locked Encryption for
 Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
