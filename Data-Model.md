@@ -116,6 +116,7 @@ Join Blocks have the following structure:
 Pack Blocks allow embedding multiple, potentially recursively-nested sub-blocks within a single, outer block. This allows the entire subtrees of deeply nested structures to be represented as a single block, or potentially a smaller number of condensed (hence "pack") blocks.
 
 ## Suggested Reading
+* [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet Design)](http://grothoff.org/christian/esed.pdf)
 * [Message-Locked Encryption for
 Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
