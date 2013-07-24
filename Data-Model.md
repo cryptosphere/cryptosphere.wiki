@@ -97,8 +97,6 @@ Shadow Blocks have the following structure:
 
 ### Join Blocks
 
-*NOTE: the initial version of the Cryptosphere will not implement join blocks. They are described here to show how the shadow tree structure can be expanded to more than one level*
-
 Join blocks are used to shadow non-leaf levels in the Merkle tree. They join together two shadow blocks, identified in the diagram above as S1 and S2. S1 points to the next level of key blocks. S2 points to the next level of shadow blocks. In addition, join blocks contain the keys to all of the shadow blocks in the next level (i.e. the ones point to by S2). This allows someone with knowledge of the join block to perform a "deep verify" of the entire structure of the Merkle tree, without revealing its contents.
 
 Join Blocks have the following structure:
@@ -110,6 +108,12 @@ Join Blocks have the following structure:
 * **S2 block ID** (`.{32}`): the ID of a shadow block which contains only the IDs (but not the keys) of the *shadow blocks* in the next level of the tree
 * **S2 block key** (`.{32}`): the secret key to the S2 block
 * **keys** (`(.{32}){1,32768}`): The secret keys for between 1 and 32768 shadow blocks (whose IDs are stored in S2) in the next level of the tree
+
+### Pack Blocks
+
+*NOTE: the initial version of the Cryptosphere will not implement pack blocks. They are described here as a potential optimization to prevent slow, deeply nested recursive lookups*
+
+Pack Blocks allow embedding multiple, potentially recursively-nested sub-blocks within a single, outer block. This allows the entire subtrees of deeply nested structures to be represented as a single block, or potentially a smaller number of condensed (hence "pack") blocks.
 
 ## Suggested Reading
 * [Efficient Sharing of Encrypted Data (GNUnet Design)](http://grothoff.org/christian/esed.pdf)
