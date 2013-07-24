@@ -35,7 +35,7 @@ Blocks are the fundamental cryptographic building component of the system. Block
 
 The following describes the initial block format. Versioning is proactively included in the system in preparation for the event that security issues are discovered in the ciphers used in this version and they need to be changed out for newer, better ciphers without known vulnerabilities.
 
-The following cryptographic primitives are used as part of a construction called [Blake2bXSalsa20Poly1305](https://github.com/cryptosphere/cryptosphere/blob/master/lib/cryptosphere/block/blake2bxsalsa20poly1305.rb):
+The following cryptographic primitives are used as part of a construction called [Blake2bXSalsa20Poly1305](https://github.com/cryptosphere/cryptosphere/blob/master/lib/cryptosphere/primitives/blake2bxsalsa20poly1305.rb):
 
 * [BLAKE2b hash function](https://blake2.net/): a fast hash function optimized for 64-bit platforms, with similar security properties to SHA3, but performance exceeding MD5 and SHA1. BLAKE2b was created after feedback from the SHA3 competition, in which the original BLAKE function was a finalist.
 * [secretbox](http://nacl.cr.yp.to/secretbox.html): an authenticated symmetric key encryption system from the [Networking and Cryptography Library (NaCl)](http://nacl.cr.yp.to/) which combines the [XSalsa20 stream cipher](http://cr.yp.to/snuffle/xsalsa-20110204.pdf) with the [Poly1305 MAC](http://cr.yp.to/mac.html). XSalsa20 is based on (and provably secure as) the Salsa20 stream cipher, one of the four finalist stream ciphers in the [eSTREAM portfolio](http://www.ecrypt.eu.org/stream/)
