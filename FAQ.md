@@ -2,8 +2,8 @@
 
 A: This is a tough question to answer as there are myriad P2P systems with various degrees of overlap. We can first look at similar and dissimilar systems:
 
-* **Similar systems:** Tahoe-LAFS, Freenet, GNUnet, MNet
-* **Dissimilar systems:** Tribler, OneSwarm, RetroShare, Tor, I2P
+* **Similar systems:** [Tahoe-LAFS](https://tahoe-lafs.org/), [Freenet](https://freenetproject.org/), [GNUnet](https://gnunet.org/), [MNet](https://en.wikipedia.org/wiki/Mnet_(peer-to-peer_network))
+* **Dissimilar systems:** [Tribler](http://www.tribler.org/), [OneSwarm](http://www.oneswarm.org/), [RetroShare](http://retroshare.sourceforge.net/), [Tor](https://www.torproject.org/), [I2P](http://www.i2p2.de/)
 
 The Cryptosphere is, at its heart, a way to distribute immutable cryptographically authenticated data structures between peers, and ensure that the data is replicated and persisted in a manner that provides a reliable storage system with similar (or potentially better) guarantees than centralized systems like Amazon S3. And, as the name implies, the primary goal is to ensure data remain confidential, potentially over long periods of time.
 
