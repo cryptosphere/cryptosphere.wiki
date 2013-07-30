@@ -44,9 +44,9 @@ BLAKE2b and secretbox are combined as follows:
 
 * **p**: is the 0 to 1 MiB plaintext to be encrypted
 * **s**: is an optional convergence secret of 0 (i.e. omitted) to 64 bytes in length
-* **k**: is the 32-byte symmetric key we will use, which we derive as BLAKE2b(p,32,s) 
-* **c**: is the encrypted block computed as secretbox(k,0,p) meaning we encrypt ***p*** under ***k*** with a nonce of zero
-* **i**: is the ID of the block, computed as BLAKE2b(c,32,"crypt.block")
+* **k**: is the 32-byte symmetric key we will use, which we derive as `BLAKE2b(p,32,s)` 
+* **c**: is the encrypted block computed as `secretbox(k,0,p)` meaning we encrypt ***p*** under ***k*** with a nonce of zero
+* **i**: is the ID of the block, computed as `BLAKE2b(c,32,"crypt.block")`
 
 This scheme deterministically computes the same block for the same combination of plaintext ***p*** and convergence secret ***s***, while also ensuring every block is encrypted under a unique key. Because we derive a unique key per block, we do not need to worry about nonces and can always supply zeroes.
 
