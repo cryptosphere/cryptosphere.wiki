@@ -119,7 +119,7 @@ Pack Blocks allow embedding multiple, potentially recursively-nested sub-blocks 
 
 #### Q: Is this combination of primitives redundant and unnecessarily slow?
 
-Arguably in a content addressable storage system where everything is authenticated through hash trees whose roots are signed, the Poly1305 MAC in this construction is redundant. Zooko argued against the use of a MAC here in his blog post [On the limits of the use cases for authenticated encryption](https://plus.google.com/108313527900507320366/posts/cMng6kChAAW).
+Arguably in this sort of content addressable storage system where everything is authenticated through hash trees whose roots are signed, the Poly1305 MAC is redundant. Zooko argued against the use of a MAC in these sorts of systems in his blog post [On the limits of the use cases for authenticated encryption](https://plus.google.com/108313527900507320366/posts/cMng6kChAAW).
 
 Some pros and cons of a MAC here:
 
