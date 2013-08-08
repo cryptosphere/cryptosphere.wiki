@@ -2,7 +2,7 @@ The Cryptosphere exposes a "blob store" model similar to Amazon S3. All files in
 
 Files have two capability levels:
 
-* **Read**: Locate and decrypt all of the content in a given block tree
+* **Read**: Locate and decrypt all of the content in a given block tree. Readers can also Repair (see below) or provide only the Repair capability to others.
 * **Repair**: Only has access to a "shadow tree." Can enumerate and verify all blocks in the tree but cannot decrypt them
 
 Files are composed of *blocks* which are the core encryption primitive of the system.
