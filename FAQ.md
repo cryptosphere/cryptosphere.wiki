@@ -7,6 +7,12 @@ A: This is a tough question to answer as there are myriad P2P systems with vario
 
 The Cryptosphere is, at its heart, a way to distribute immutable cryptographically authenticated data structures between peers, and ensure that the data is replicated and persisted in a manner that provides a reliable storage system with similar (or potentially better) guarantees than centralized systems like Amazon S3. And, as the name implies, the primary goal is to ensure data remain confidential, potentially over long periods of time.
 
+### Q: Is the Cryptosphere being actively developed?
+
+Yes, the system is being actively developed (as of August 2013). You can track our progress via the Github commit log or on Trello:
+
+https://trello.com/b/WMKsvLOW/cryptosphere
+
 ### Q: Will the Cryptosphere provide an anonymizing overlay network like Freenet and GNUnet?
 
 Not for now. If you want to keep your IP address anonymous while using the Cryptosphere you will need to use a service like [Tor](https://www.torproject.org/) or [I2P](http://www.i2p2.de/) to do so.
