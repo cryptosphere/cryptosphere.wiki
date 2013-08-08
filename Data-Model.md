@@ -115,6 +115,25 @@ Join Blocks have the following structure:
 
 Pack Blocks allow embedding multiple, potentially recursively-nested sub-blocks within a single, outer block. This allows the entire subtrees of deeply nested structures to be represented as a single block, or potentially a smaller number of condensed (hence "pack") blocks.
 
+### Open Questions
+
+#### Q: Is this combination of primitives redundant and unnecessarily slow?
+
+Arguably in a content addressable storage system where everything is authenticated through hash trees whose roots are signed, the Poly1305 MAC in this construction is redundant. Zooko argued against the use of a MAC here in his blog post [On the limits of the use cases for authenticated encryption](https://plus.google.com/108313527900507320366/posts/cMng6kChAAW).
+
+Some pros and cons of a MAC here:
+
+***Pros:*** (XSalsa20Poly1305)
+* djb doesn't make mistakes (most of the time). Using cryptographer-supplied authenticated encryption gives us a larger safety margin
+* Cryptographically secure bug (or potential attack?) detection: guaranteed to blow up if we supply the wrong key or if the ciphertext is corrupt
+
+***Cons:*** (XSalsa20, potentialy with CRC32)
+* We can authenticate content by its ID (hash of its ciphertext) alone
+* Anyone else who has access to the same key (e.g. potentially an attacker) can create ciphertexts under that same key. We *need* to check the Blake2b hash to ensure we have the correct content
+* Speed. Could run a faster primitive across the plaintext (e.g. CRC32) and append it to the plaintext prior to encryption to detect software errors
+
+NOTE: It is not being suggested that CRC32 be used as a cryptographically secure MAC in this context. The CRC would be added as a last step to ensure that after complex distributed tree structure has been reassembled into a larger file from multiple encrypted pieces that the entire thing went off without a hitch and we've successfully reassembled the file without hitting bugs in the software. Integrity of each of the blocks would first validated with Blake2b and confidentiality of both the plaintext and the CRC value would be provided by XSalsa20. 
+
 ## Suggested Reading
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet Design)](http://grothoff.org/christian/esed.pdf)
