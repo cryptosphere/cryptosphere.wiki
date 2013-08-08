@@ -5,5 +5,6 @@
 * [[Data Model]]: how the Cryptosphere stores data
 
 ---
+* [[Reading List]]: books and papers that influenced the Cryptosphere's design
 * [[I Broke The Cryptosphere]]: our bug bounty program
 * [[Logo Ciphers]]: crack progressively harder ciphers embedded in the Cryptosphere logo
