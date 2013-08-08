@@ -123,11 +123,11 @@ Arguably in this sort of content addressable storage system where everything is 
 
 Some pros and cons of a MAC here:
 
-***Pros:*** (XSalsa20Poly1305)
+***Pros:*** (in favor of XSalsa20Poly1305)
 * djb doesn't make mistakes (most of the time). Using cryptographer-supplied authenticated encryption gives us a larger safety margin
 * Cryptographically secure bug (or potential attack?) detection: guaranteed to blow up if we supply the wrong key or if the ciphertext is corrupt
 
-***Cons:*** (XSalsa20, potentialy with CRC32)
+***Cons:*** (would favor XSalsa20, potentially in combination with CRC32)
 * We can authenticate content by its ID (hash of its ciphertext) alone
 * Anyone else who has access to the same key (e.g. potentially an attacker) can create ciphertexts under that same key. We *need* to check the Blake2b hash to ensure we have the correct content
 * Speed. Could run a faster primitive across the plaintext (e.g. CRC32) and append it to the plaintext prior to encryption to detect software errors
