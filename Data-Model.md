@@ -130,9 +130,7 @@ Some pros and cons of a MAC here:
 ***Cons:*** (would favor "naked" XSalsa20, potentially in combination with CRC32)
 * We can authenticate content by its ID (hash of its ciphertext) alone
 * Anyone else who has access to the same key (e.g. potentially an attacker) can create ciphertexts under that same key. We *need* to check the Blake2b hash to ensure we have the correct content
-* Speed. Could run a faster primitive across the plaintext (e.g. CRC32) and append it to the plaintext prior to encryption to detect software errors
-
-NOTE: It is not being suggested that CRC32 be used as a cryptographically secure MAC in this context. The CRC would be added as a last step to ensure that after complex distributed tree structure has been reassembled into a larger file from multiple encrypted pieces that the entire thing went off without a hitch and we've successfully reassembled the file without hitting bugs in the software. Integrity of each of the blocks would first validated with Blake2b and confidentiality of both the plaintext and the CRC value would be provided by XSalsa20. 
+* Speed. Not having to compute the Poly1305 MAC would improve the performance of the system
 
 ## Suggested Reading
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
