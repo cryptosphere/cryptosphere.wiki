@@ -11,7 +11,7 @@ The Cryptosphere is, at its heart, a way to distribute immutable cryptographical
 
 Yes, the system is being actively developed (as of August 2013). You can track our progress via the Github commit log or on Trello:
 
-https://trello.com/b/WMKsvLOW/cryptosphere
+* [Cryptosphere Trello board](https://trello.com/b/WMKsvLOW/cryptosphere)
 
 ### Q: Will the Cryptosphere provide an anonymizing overlay network like Freenet and GNUnet?
 
