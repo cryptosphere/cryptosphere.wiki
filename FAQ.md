@@ -15,7 +15,7 @@ Yes, the system is being actively developed (as of August 2013). You can track o
 
 ### Q: Isn't web security really hard? How can any system involving web browsers ever be secure?
 
-We admit, it's a very, very, very hard problem. But it's a problem being worked on from many different angles. The Cryptosphere's main contribution is a **content security model** for the web: attackers who compromise hosts cannot alter the contents of a web site without cryptographic keys.
+We admit, it's a very, very, very hard problem. But it's a problem being worked on from many different angles. The Cryptosphere's main contribution is a *content security model* for the web: attackers who compromise hosts cannot alter the contents of a web site without cryptographic keys.
 
 The Cryptosphere also integrates others' efforts towards making the browser more secure using new "HTML5" features: [<iframe sandbox>][sandbox] (via [Oasis.js][oasis]), [MessageChannel][messagechannel], [Content Security Policy (CSP)][csp]
 
