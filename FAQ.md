@@ -17,7 +17,7 @@ Yes, the system is being actively developed (as of August 2013). You can track o
 
 We admit, it's a very, very, very hard problem. But it's a problem being worked on from many different angles. The Cryptosphere's main contribution is a *content security model* for the web: attackers who compromise hosts cannot alter the contents of a web site without cryptographic keys.
 
-The Cryptosphere also integrates others' efforts towards making the browser more secure using new "HTML5" features: [<iframe sandbox>][sandbox] (via [Oasis.js][oasis]), [MessageChannel][messagechannel], [Content Security Policy (CSP)][csp]
+The Cryptosphere also integrates others' efforts towards making the browser more secure using new "HTML5" features: [iframe sandboxes][sandbox] (via [Oasis.js][oasis]), [MessageChannel][messagechannel], and [Content Security Policy (CSP)][csp]
 
 [sandbox]: http://www.html5rocks.com/en/tutorials/security/sandboxed-iframes/
 [oasis]: http://oasisjs.com/
