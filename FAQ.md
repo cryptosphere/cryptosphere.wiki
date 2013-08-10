@@ -13,6 +13,17 @@ Yes, the system is being actively developed (as of August 2013). You can track o
 
 * [Cryptosphere Trello board](https://trello.com/b/WMKsvLOW/cryptosphere)
 
+### Q: Isn't web security really hard? How can any system involving web browsers ever be secure?
+
+We admit, it's a very, very, very hard problem. But it's a problem being worked on from many different angles. The Cryptosphere's main contribution is a **content security model** for the web: attackers who compromise hosts cannot alter the contents of a web site without cryptographic keys.
+
+The Cryptosphere also integrates others' efforts towards making the browser more secure using new "HTML5" features: [<iframe sandbox>][sandbox] (via [Oasis.js][oasis]), [MessageChannel][messagechannel], [Content Security Policy (CSP)][csp]
+
+[sandbox]: http://www.html5rocks.com/en/tutorials/security/sandboxed-iframes/
+[oasis]: http://oasisjs.com/
+[messagechannel]: http://www.whatwg.org/specs/web-apps/current-work/multipage/web-messaging.html
+[csp]: https://developer.mozilla.org/en-US/docs/Security/CSP/Introducing_Content_Security_Policy)
+
 ### Q: Will the Cryptosphere provide an anonymizing overlay network like Freenet and GNUnet?
 
 Not for now. If you want to keep your IP address anonymous while using the Cryptosphere you will need to use a service like [Tor](https://www.torproject.org/) or [I2P](http://www.i2p2.de/) to do so.
