@@ -20,3 +20,7 @@ Not for now. If you want to keep your IP address anonymous while using the Crypt
 ### Q: Do I have to provide storage service in the network to use it, or can I pay my way (e.g. with Bitcoins) instead?
 
 A: Yes, it should be possible to purchase storage service from other peers.
+
+### Q: Why do you use Google Groups if you're such fans of privacy and decentralization?
+
+A: We're fans of good user experience as well as not having to maintain things like mailing list ourselves because "the cloud" hosts it for us. We hope one day that a Google Groups like tool can be built on top of the Cryptosphere, but we have to build the Cryptosphere first. Google Groups acts like any other public mailing list, and you'd reveal nothing more to Google than if we ran our own copy of Mailman or ezmlm with a web archive.
