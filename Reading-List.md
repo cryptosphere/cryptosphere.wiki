@@ -11,3 +11,4 @@ Below are some of the books and papers describing ideas, systems, and knowledge 
 * [Incentive-driven QoS in peer-to-peer overlays](http://discovery.ucl.ac.uk/19490/1/19490.pdf)
 * [Enforcing collaboration in peer-to-peer routing services](http://www.cs.ox.ac.uk/people/andy.twigg/pubs/2003-kademlia-trust.pdf)
 * [Security Considerations for Peer-to-Peer Distributed Hash Tables](http://and.they.can.be.quite.long.3.4.0.f.0.6.a.0.1.0.0.2.ip6.arpa/~bauerm/names/DHTsec.pdf)
+* [Hang With Your Buddies to Resist Intersection Attacks](http://arxiv.org/pdf/1305.5236.pdf)
