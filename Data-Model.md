@@ -132,6 +132,17 @@ Some pros and cons of a MAC here:
 * Anyone else who has access to the same key (e.g. potentially an attacker) can create ciphertexts under that same key. We *need* to check the Blake2b hash to ensure we have the correct content
 * Speed. Not having to compute the Poly1305 MAC would improve the performance of the system
 
+## Feedback
+
+#### CodesInChaos:
+
+* Should compute hashes of both plaintext (unkeyed) and ciphertext
+* Shouldn't use convergence secret as key of plaintext hash. Hash the convergence secret with the hash of the plaintext after computing that unkeyed
+* Should specify how files are divided into chunks (i.e. can last block be <1MiB or is it padded?)
+* Should specify a file length
+* Block header format should be extensible
+* Versioning and compatibility suck
+
 ## Suggested Reading
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet Design)](http://grothoff.org/christian/esed.pdf)
