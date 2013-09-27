@@ -142,6 +142,7 @@ Some pros and cons of a MAC here:
 * Should specify a file length
 * Block header format should be extensible
 * Versioning and compatibility suck
+* See [Merkator File Spec](https://gist.github.com/CodesInChaos/78b950b1489d5fa3de85)
 
 ## Suggested Reading
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
