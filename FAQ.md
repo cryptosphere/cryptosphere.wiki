@@ -9,7 +9,7 @@ The Cryptosphere is, at its heart, a way to distribute immutable cryptographical
 
 ### Q: Is the Cryptosphere being actively developed?
 
-Yes, the system is being actively developed (as of August 2013). You can track our progress via the Github commit log or on Trello:
+Yes, the system is being actively developed (as of October 2013). You can track our progress via the Github commit log or on Trello:
 
 * [Cryptosphere Trello board](https://trello.com/b/WMKsvLOW/cryptosphere)
 
