@@ -9,13 +9,13 @@ The Cryptosphere is, at its heart, a way to distribute immutable cryptographical
 
 ### Q: Is the Cryptosphere being actively developed?
 
-Yes, the system is being actively developed (as of October 2013). You can track our progress via the Github commit log or on Trello:
+A: Yes, the system is being actively developed (as of October 2013). You can track our progress via the Github commit log or on Trello:
 
 * [Cryptosphere Trello board](https://trello.com/b/WMKsvLOW/cryptosphere)
 
 ### Q: Isn't web security really hard? How can any system involving web browsers ever be secure?
 
-We admit, it's a very, very, very hard problem. But it's a problem being worked on from many different angles. The Cryptosphere's main contribution is a *content security model* for the web: attackers who compromise hosts cannot alter the contents of a web site without cryptographic keys.
+A: We admit, it's a very, very, very hard problem, and we are bound to make mistakes along the way. But it's a problem being worked on from many different angles. The Cryptosphere's main contribution is a *content security model* for the web: attackers who compromise hosts cannot alter the contents of a web site without cryptographic keys.
 
 The Cryptosphere also integrates others' efforts towards making the browser more secure using new "HTML5" features: [iframe sandboxes][sandbox] (via [Oasis.js][oasis]), [MessageChannel][messagechannel], and [Content Security Policy (CSP)][csp]
 
@@ -23,6 +23,14 @@ The Cryptosphere also integrates others' efforts towards making the browser more
 [oasis]: http://oasisjs.com/
 [messagechannel]: http://www.whatwg.org/specs/web-apps/current-work/multipage/web-messaging.html
 [csp]: https://developer.mozilla.org/en-US/docs/Security/CSP/Introducing_Content_Security_Policy)
+
+### Q: Why not build the Cryptosphere entirely in a web browser using technologies like WebRTC and WebCrypto? Why have a backend component at all?
+
+A: We look at web browsers as a hostile environment, and want to "airgap" the parts of the system that provide security from the browser itself. For this reason we never expose encryption keys into the browser environment at all. Browsers are given non-transferrable session tokens which are used in place of cryptographic keys, so vulnerabilities in web applications themselves do not compromise the encryption keys that keep the system secure.
+
+This means that coding mistakes in the HTML/JS applications that run on top of the Cryptosphere cannot expose cryptographic tokens to third parties. This prevents a [vulnerability in other web-based encryption systems][megapwn] where a simple code change in an application can be used to steal encryption keys and send them to a third party server.
+
+[megapwn]: http://nzkoz.github.io/MegaPWN/
 
 ### Q: Will the Cryptosphere provide an anonymizing overlay network like Freenet and GNUnet?
 
