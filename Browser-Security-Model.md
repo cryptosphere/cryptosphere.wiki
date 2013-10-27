@@ -5,3 +5,5 @@ Browser security is hard! The Cryptosphere attempts to simplify the browser secu
 ![Browser Security Diagram](https://raw.github.com/cryptosphere/cryptosphere/master/images/browser-security.png)
 
 ### Breakdown
+
+Coming soon!
