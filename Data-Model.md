@@ -147,5 +147,6 @@ Some pros and cons of a MAC here:
 ## Suggested Reading
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet Design)](http://grothoff.org/christian/esed.pdf)
+* [Practical Oblivious Storage](http://www.ics.uci.edu/~goodrich/pubs/codaspy12.pdf)
 * [Message-Locked Encryption for
 Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
