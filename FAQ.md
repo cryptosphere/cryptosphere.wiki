@@ -9,9 +9,9 @@ The Cryptosphere is, at its heart, a way to distribute immutable cryptographical
 
 ### Q: Is the Cryptosphere being actively developed?
 
-A: Yes, the system is being actively developed (as of December 2013). You can track our progress via the Github commit log or on Trello:
+A: We are presently researching the prerequisite ideas of the Cryptosphere in a separate project called Confusion:
 
-* [Cryptosphere Trello board](https://trello.com/b/WMKsvLOW/cryptosphere)
+https://github.com/cryptosphere/confusion
 
 ### Q: Isn't web security really hard? How can any system involving web browsers ever be secure?
 
