@@ -9,7 +9,7 @@ The Cryptosphere is, at its heart, a way to distribute immutable cryptographical
 
 ### Q: Is the Cryptosphere being actively developed?
 
-A: We are presently researching the prerequisite ideas of the Cryptosphere in a separate project called Confusion:
+A: We are presently researching the prerequisite ideas of the Cryptosphere in a separate project called Confusion, which aims to provide an encrypted messaging system using the same prerequisite components as the Cryptosphere:
 
 https://github.com/cryptosphere/confusion
 
