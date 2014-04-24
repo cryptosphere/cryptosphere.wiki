@@ -15,7 +15,7 @@ https://github.com/cryptosphere/confusion
 
 ### Q: Isn't web security really hard? How can any system involving web browsers ever be secure?
 
-A: We admit, it's a very, very, very hard problem, and we are bound to make mistakes along the way. But it's a problem being worked on from many different angles. The Cryptosphere's main contribution is a *content security model* for the web: attackers who compromise hosts cannot alter the contents of a web site without cryptographic keys.
+A: We admit, it's a very, very, very hard problem, and we are bound to make mistakes along the way. But it's a problem being worked on from many different angles. The Cryptosphere's main contribution is a *data security model* for the web: attackers who compromise hosts cannot alter the contents of a web site without cryptographic keys.
 
 The Cryptosphere also integrates others' efforts towards making the browser more secure using new "HTML5" features: [iframe sandboxes][sandbox] (via [Oasis.js][oasis]), [MessageChannel][messagechannel], and [Content Security Policy (CSP)][csp]
 
