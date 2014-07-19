@@ -150,3 +150,4 @@ Some pros and cons of a MAC here:
 * [Practical Oblivious Storage](http://www.ics.uci.edu/~goodrich/pubs/codaspy12.pdf)
 * [Message-Locked Encryption for
 Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
+* [IPFS - Content Addressed, Versioned, P2P File System](http://static.benet.ai/t/ipfs.pdf)
