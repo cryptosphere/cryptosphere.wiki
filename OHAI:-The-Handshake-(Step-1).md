@@ -1,6 +1,0 @@
-OHAI is the packet the Cryptosphere uses to introduce one peer to another. It's a particularly precarious packet, because it must by design be constructed in a way that any other peer in the system is capable of decrypting it. When a stranger is talking to a stranger, it's impossible for them to have shared secrets.
-
-In order to secure OHAI packets we must obfuscate them. At this point I'm sure the old adage about security by obscurity is ringing in your ears. However, there's a particular threat that a system like the Cryptosphere must deal with: deep packet inspection. Systems like the Great Firewall employ deep packet inspection to locate and block services that are deemed a threat by the powers that be. To defeat these systems, a worthwhile goal is to make detecting such a packet so computationally expensive that it's unrealistic for a general purpose packet router to detect such packets in realtime.
-
-The Cryptosphere attempts to defeat such systems by AES encrypting the OHAI packet with the recipient node's ID. This offers no real security as node IDs are publicly available information, however to even be able to decrypt the packets the system is using the packet inspection software must have knowledge of node ID to IP address mappings. The only way to obtain node IDs is by exploring the Cryptosphere DHT itself.
-
