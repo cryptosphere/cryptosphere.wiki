@@ -148,6 +148,7 @@ Some pros and cons of a MAC here:
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet Design)](http://grothoff.org/christian/esed.pdf)
 * [Practical Oblivious Storage](http://www.ics.uci.edu/~goodrich/pubs/codaspy12.pdf)
+* [The Melbourne Shuffle: Improving Oblivious Storage in the Cloud](http://arxiv.org/pdf/1402.5524v1.pdf)
 * [Message-Locked Encryption for
 Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
 * [IPFS - Content Addressed, Versioned, P2P File System](http://static.benet.ai/t/ipfs.pdf)
