@@ -24,10 +24,6 @@ Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
 * [Security Considerations for Peer-to-Peer Distributed Hash Tables](http://and.they.can.be.quite.long.3.4.0.f.0.6.a.0.1.0.0.2.ip6.arpa/~bauerm/names/DHTsec.pdf)
 * [Hang With Your Buddies to Resist Intersection Attacks](http://arxiv.org/pdf/1305.5236.pdf)
 
-## Web Security
-
-* [The Tangled Web: A Guide to Securing Modern Web Applications](http://nostarch.com/tangledweb)
-
 ## Capabilities
 
 * [Access Control (v0.1) - Ben Laurie](http://www.links.org/files/capabilities.pdf)
@@ -36,3 +32,7 @@ Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
 * [Capability Myths Demolished - Mark Miller](http://zesty.ca/capmyths/usenix.pdf)
 * [ACLs don't - Tyler Close](http://waterken.sourceforge.net/aclsdont/current.pdf)
 * [Waterken Web: Secure Interoperation Using a Capability Messaging Protocol - Tyler Close](http://www.omg.org/news/meetings/workshops/DOCsec-2003/08-1_Close.pdf)
+
+## Web Security
+
+* [The Tangled Web: A Guide to Securing Modern Web Applications](http://nostarch.com/tangledweb)
