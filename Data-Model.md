@@ -145,10 +145,5 @@ Some pros and cons of a MAC here:
 * See [Merkator File Spec](https://gist.github.com/CodesInChaos/78b950b1489d5fa3de85)
 
 ## Suggested Reading
-* [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
-* [Efficient Sharing of Encrypted Data (GNUnet Design)](http://grothoff.org/christian/esed.pdf)
-* [Practical Oblivious Storage](http://www.ics.uci.edu/~goodrich/pubs/codaspy12.pdf)
-* [The Melbourne Shuffle: Improving Oblivious Storage in the Cloud](http://arxiv.org/pdf/1402.5524v1.pdf)
-* [Message-Locked Encryption for
-Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
-* [IPFS - Content Addressed, Versioned, P2P File System](http://static.benet.ai/t/ipfs.pdf)
+
+Please see [P2P Storage section of our Reading List](Reading-List#p2p-storage)
