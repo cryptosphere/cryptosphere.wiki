@@ -1,6 +1,7 @@
 Below are some of the books and papers describing ideas, systems, and knowledge which directly or indirectly influenced the Cryptosphere's design and implementation. If you're interested in contributing to the Cryptosphere, you might find them informative.
 
-* [The Tangled Web: A Guide to Securing Modern Web Applications](http://nostarch.com/tangledweb)
+## Distributed P2P Storage
+
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [A Distributed Decentralized Information Storage and Retrieval System (Freenet)](http://freenetproject.org/papers/ddisrs.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet)](http://grothoff.org/christian/esed.pdf)
@@ -13,3 +14,8 @@ Below are some of the books and papers describing ideas, systems, and knowledge 
 * [Security Considerations for Peer-to-Peer Distributed Hash Tables](http://and.they.can.be.quite.long.3.4.0.f.0.6.a.0.1.0.0.2.ip6.arpa/~bauerm/names/DHTsec.pdf)
 * [Hang With Your Buddies to Resist Intersection Attacks](http://arxiv.org/pdf/1305.5236.pdf)
 * [An Agenda for Robust Peer-to-Peer Storage](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.2.4077&rep=rep1&type=pdf)
+* [The Tangled Web: A Guide to Securing Modern Web Applications](http://nostarch.com/tangledweb)
+
+# Capabilities
+
+* [The Confused Deputy (or why capabilities might have been invented)](http://zoo.cs.yale.edu/classes/cs422/2010/bib/hardy88confused.pdf)
