@@ -5,7 +5,6 @@ Below are some of the books and papers describing ideas, systems, and knowledge 
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [A Distributed Decentralized Information Storage and Retrieval System (Freenet)](http://freenetproject.org/papers/ddisrs.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet)](http://grothoff.org/christian/esed.pdf)
-* [Waterken Web: Secure Interoperation Using a Capability Messaging Protocol](http://www.omg.org/news/meetings/workshops/DOCsec-2003/08-1_Close.pdf)
 * [Samsara: Honor Among Thieves in Peer-to-Peer Storage](http://www.eecs.harvard.edu/~mema/courses/cs264/papers/samsara-sosp2003.pdf)
 * [The Sybil Attack](http://research.microsoft.com/pubs/74220/IPTPS2002.pdf)
 * [A Sybilproof Indirect Reciprocity Mechanism for Peer-to-Peer Networks](http://discovery.ucl.ac.uk/14962/1/14962.pdf)
@@ -18,4 +17,9 @@ Below are some of the books and papers describing ideas, systems, and knowledge 
 
 # Capabilities
 
-* [The Confused Deputy (or why capabilities might have been invented)](http://zoo.cs.yale.edu/classes/cs422/2010/bib/hardy88confused.pdf)
+* [Access Control (v0.1) - Ben Laurie](http://www.links.org/files/capabilities.pdf)
+* [The Confused Deputy (or why capabilities might have been invented) - Norm Hardy](http://zoo.cs.yale.edu/classes/cs422/2010/bib/hardy88confused.pdf)
+* [Capability-based Financial Instruments - Mark Miller](http://www.erights.org/elib/capability/ode/ode.pdf)
+* [Capability Myths Demolished - Mark Miller](http://zesty.ca/capmyths/usenix.pdf)
+* [ACLs don't - Tyler Close](http://waterken.sourceforge.net/aclsdont/current.pdf)
+* [Waterken Web: Secure Interoperation Using a Capability Messaging Protocol - Tyler Close](http://www.omg.org/news/meetings/workshops/DOCsec-2003/08-1_Close.pdf)
