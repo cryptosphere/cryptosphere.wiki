@@ -6,16 +6,22 @@ Below are some of the books and papers describing ideas, systems, and knowledge 
 * [A Distributed Decentralized Information Storage and Retrieval System (Freenet)](http://freenetproject.org/papers/ddisrs.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet)](http://grothoff.org/christian/esed.pdf)
 * [Samsara: Honor Among Thieves in Peer-to-Peer Storage](http://www.eecs.harvard.edu/~mema/courses/cs264/papers/samsara-sosp2003.pdf)
+* [Hang With Your Buddies to Resist Intersection Attacks](http://arxiv.org/pdf/1305.5236.pdf)
+* [An Agenda for Robust Peer-to-Peer Storage](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.2.4077&rep=rep1&type=pdf)
+
+## P2P / DHT Security
+
 * [The Sybil Attack](http://research.microsoft.com/pubs/74220/IPTPS2002.pdf)
 * [A Sybilproof Indirect Reciprocity Mechanism for Peer-to-Peer Networks](http://discovery.ucl.ac.uk/14962/1/14962.pdf)
 * [Incentive-driven QoS in peer-to-peer overlays](http://discovery.ucl.ac.uk/19490/1/19490.pdf)
 * [Enforcing collaboration in peer-to-peer routing services](http://www.cs.ox.ac.uk/people/andy.twigg/pubs/2003-kademlia-trust.pdf)
 * [Security Considerations for Peer-to-Peer Distributed Hash Tables](http://and.they.can.be.quite.long.3.4.0.f.0.6.a.0.1.0.0.2.ip6.arpa/~bauerm/names/DHTsec.pdf)
-* [Hang With Your Buddies to Resist Intersection Attacks](http://arxiv.org/pdf/1305.5236.pdf)
-* [An Agenda for Robust Peer-to-Peer Storage](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.2.4077&rep=rep1&type=pdf)
+
+## Web Security
+
 * [The Tangled Web: A Guide to Securing Modern Web Applications](http://nostarch.com/tangledweb)
 
-# Capabilities
+## Capabilities
 
 * [Access Control (v0.1) - Ben Laurie](http://www.links.org/files/capabilities.pdf)
 * [The Confused Deputy (or why capabilities might have been invented) - Norm Hardy](http://zoo.cs.yale.edu/classes/cs422/2010/bib/hardy88confused.pdf)
