@@ -5,6 +5,7 @@ Below are some of the books and papers describing ideas, systems, and knowledge 
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [A Distributed Decentralized Information Storage and Retrieval System (Freenet)](http://freenetproject.org/papers/ddisrs.pdf)
 * [Efficient Sharing of Encrypted Data (GNUnet)](http://grothoff.org/christian/esed.pdf)
+* [MaidSafe Distributed File System](http://maidsafe.net/Whitepapers/pdf/MaidSafeDistributedFileSystem.pdf)
 * [Samsara: Honor Among Thieves in Peer-to-Peer Storage](http://www.eecs.harvard.edu/~mema/courses/cs264/papers/samsara-sosp2003.pdf)
 * [An Agenda for Robust Peer-to-Peer Storage](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.2.4077&rep=rep1&type=pdf)
 * [Practical Oblivious Storage](https://www.ics.uci.edu/~goodrich/pubs/codaspy12.pdf)
