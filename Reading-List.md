@@ -1,6 +1,6 @@
 Below are some of the books and papers describing ideas, systems, and knowledge which directly or indirectly influenced the Cryptosphere's design and implementation. If you're interested in contributing to the Cryptosphere, you might find them informative.
 
-## Distributed P2P Storage
+## P2P Storage
 
 * [Tahoe - The Least-Authority Filesystem (Tahoe-LAFS)](http://www.laser.dist.unige.it/Repository/IPI-1011/FileSystems/TahoeDFS.pdf)
 * [A Distributed Decentralized Information Storage and Retrieval System (Freenet)](http://freenetproject.org/papers/ddisrs.pdf)
