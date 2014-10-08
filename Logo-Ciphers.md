@@ -1,4 +1,4 @@
-The Cryptosphere logos contain cryptographic puzzles that get progressively harder each time the logo is updated. This page documents them for people too lazy to dig through the git repository.
+The Cryptosphere logos contain cryptographic puzzles that get progressively harder each time the logo is updated. This page documents them for people too lazy to dig through the git repository. Though for the genuinely curious, there are certainly lots of clues buried in the git repository!
 
 ## Level 1: Short Message
 
