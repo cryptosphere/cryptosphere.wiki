@@ -32,6 +32,7 @@ Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
 * [Capability Myths Demolished - Mark Miller](http://zesty.ca/capmyths/usenix.pdf)
 * [ACLs don't - Tyler Close](http://waterken.sourceforge.net/aclsdont/current.pdf)
 * [Waterken Web: Secure Interoperation Using a Capability Messaging Protocol - Tyler Close](http://www.omg.org/news/meetings/workshops/DOCsec-2003/08-1_Close.pdf)
+* [Policy as Types](http://arxiv.org/pdf/1307.7766v2.pdf)
 
 ## Web Security
 
