@@ -9,9 +9,13 @@ The Cryptosphere is, at its heart, a way to distribute immutable cryptographical
 
 ### Q: Is the Cryptosphere being actively developed?
 
-A: We are presently (as of July 2014) researching the prerequisite ideas of the Cryptosphere in a separate project called Confusion, which aims to provide an encrypted messaging system using the same prerequisite components as the Cryptosphere:
+A: We are presently (as of May 2015) researching the prerequisite ideas of the Cryptosphere in a separate project called Confusion, which aims to provide an encrypted messaging system using the same prerequisite components as the Cryptosphere:
 
 https://github.com/cryptosphere/confusion
+
+### Q: What technologies is the Cryptosphere based on? Does it use BitTorrent or the Bitcoin blockchain?
+
+A: No, the Cryptosphere is targeting highly reactive realtime behaviors, and BitTorrent and the Bitcoin blockchain are unsuitable for this. The Cryptosphere is built on novel, purpose-driven protocols optimized for low-latency, realtime operation.
 
 ### Q: Isn't web security really hard? How can any system involving web browsers ever be secure?
 
