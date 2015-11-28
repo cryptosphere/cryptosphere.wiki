@@ -30,10 +30,11 @@ Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
 * [Enigma: Decentralized Computation Platform with
 Guaranteed Privacy](http://enigma.media.mit.edu/enigma_full.pdf)
 
-## Capabilities
+## Capabilities and Credentials
 
 * [Access Control (v0.1) - Ben Laurie](http://www.links.org/files/capabilities.pdf)
 * [The Confused Deputy (or why capabilities might have been invented) - Norm Hardy](http://zoo.cs.yale.edu/classes/cs422/2010/bib/hardy88confused.pdf)
+* [Robust Composition: Towards a Unified Approach to Access Control and Concurrency Control](http://www.erights.org/talks/thesis/markm-thesis.pdf)
 * [Capability-based Financial Instruments - Mark Miller](http://www.erights.org/elib/capability/ode/ode.pdf)
 * [Capability Myths Demolished - Mark Miller](http://zesty.ca/capmyths/usenix.pdf)
 * [ACLs don't - Tyler Close](http://waterken.sourceforge.net/aclsdont/current.pdf)
