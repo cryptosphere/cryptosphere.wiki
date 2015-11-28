@@ -11,6 +11,7 @@ Below are some of the books and papers describing ideas, systems, and knowledge 
 * [Practical Oblivious Storage](https://www.ics.uci.edu/~goodrich/pubs/codaspy12.pdf)
 * [The Melbourne Shuffle: Improving Oblivious Storage in the Cloud
 ](http://arxiv.org/pdf/1402.5524v1.pdf)
+* [Message-Locked Encryption and Secure Deduplication](https://eprint.iacr.org/2012/631.pdf)
 * [Message-Locked Encryption for
 Lock-Dependent Messages](http://research.microsoft.com/pubs/192518/dedup.pdf)
 * [IPFS - Content Addressed, Versioned, P2P File System](http://static.benet.ai/t/ipfs.pdf)
